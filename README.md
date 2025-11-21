@@ -45,7 +45,8 @@
 
 ### 系统要求
 - Python 3.8+
-- Windows / ~~ macOS / Linux ~~
+- Windows 
+~~/ macOS / Linux~~
 
 ### 安装步骤
 ```bash
@@ -54,7 +55,7 @@ git clone https://github.com/jiaxiaogao/indiebot.git
 cd IndieBot
 
 # 安装依赖
-~~pip install -r requirements.txt~~
+#pip install -r requirements.txt
 
 # 运行应用
-~~python main.py~~
+#python main.py
